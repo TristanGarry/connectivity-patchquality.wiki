@@ -1,0 +1,1 @@
+Please take a look at my final [writeup](https://github.com/TristanGarry/connectivity-patchquality/blob/master/397_ex.pdf) if you would like to know more about the project. 
